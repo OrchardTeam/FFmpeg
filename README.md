@@ -1,6 +1,6 @@
-# FFmpeg for TeaVM, single threaded
+# FFmpeg for TeaVM (single threaded)
 
-FFmpeg 9.1 for Java in the browser, with no real threads. It works in an HTML file you just double click.
+FFmpeg 9.1 for Java in the browser, w/ no real threads.
 
 Newer FFmpeg won't run without threads, and browsers only allow those on sites that send special headers. Here all of FFmpeg's threads take turns inside one web worker instead, so it doesn't need any of that. It's slower than [ffmpeg-teavm](https://github.com/ReflexNextgen/ffmpeg-teavm), which uses real ones.
 
